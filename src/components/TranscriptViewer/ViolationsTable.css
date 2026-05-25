@@ -1,0 +1,151 @@
+/* Таблица нарушений в стиле РЖД */
+
+.violations-table__container {
+  border-top: 3px solid #E31E24 !important;
+}
+
+.violations-table__title {
+  color: #0055A5;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 1rem;
+  letter-spacing: 0.5px;
+}
+
+.violations-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0;
+}
+
+.violations-table__header-row {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}
+
+.violations-table__header {
+  padding: 12px 16px;
+  text-align: left;
+  font-weight: 600;
+  color: #0055A5;
+  text-transform: uppercase;
+  font-size: 0.875rem;
+  letter-spacing: 0.5px;
+}
+
+.violations-table__header--label {
+  width: 60%;
+}
+
+.violations-table__header--status {
+  width: 40%;
+}
+
+.violations-table__row {
+  border-bottom: 1px solid #dee2e6;
+  transition: background-color 0.2s ease;
+}
+
+.violations-table__row:last-child {
+  border-bottom: none;
+}
+
+.violations-table__row:hover {
+  background-color: #f8f9fa;
+}
+
+.violations-table__row--error {
+  background-color: rgba(227, 30, 36, 0.05);
+}
+
+.violations-table__row--error:hover {
+  background-color: rgba(227, 30, 36, 0.1);
+}
+
+.violations-table__row--success {
+  background-color: rgba(34, 197, 94, 0.05);
+}
+
+.violations-table__row--success:hover {
+  background-color: rgba(34, 197, 94, 0.1);
+}
+
+.violations-table__cell {
+  padding: 12px 16px;
+  vertical-align: middle;
+}
+
+.violations-table__cell--label {
+  font-weight: 500;
+  color: #333;
+}
+
+.violations-table__cell--status {
+  padding-left: 24px;
+}
+
+.violations-table__cell--description {
+  padding: 12px 16px;
+  background-color: rgba(227, 30, 36, 0.05);
+  border-top: 1px solid rgba(227, 30, 36, 0.2);
+}
+
+.violations-table__status-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.violations-table__icon {
+  flex-shrink: 0;
+}
+
+.violations-table__icon--error {
+  color: #E31E24;
+}
+
+.violations-table__icon--success {
+  color: #22c55e;
+}
+
+.violations-table__status-text {
+  font-weight: 600;
+  text-transform: lowercase;
+  font-size: 0.9rem;
+}
+
+.violations-table__status-text--error {
+  color: #E31E24;
+}
+
+.violations-table__status-text--success {
+  color: #22c55e;
+}
+
+.violations-table__description {
+  color: #666;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  padding-left: 28px;
+}
+
+/* Адаптивность для маленьких экранов */
+@media (max-width: 768px) {
+  .violations-table__header {
+    padding: 10px 12px;
+    font-size: 0.75rem;
+  }
+  
+  .violations-table__cell {
+    padding: 10px 12px;
+  }
+  
+  .violations-table__status-text {
+    font-size: 0.8rem;
+  }
+  
+  .violations-table__description {
+    font-size: 0.8rem;
+    padding-left: 20px;
+  }
+}
